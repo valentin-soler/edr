@@ -79,3 +79,17 @@ bash wazuh-install.sh --wazuh-server wazuh-1
 ![](img/Capture%20d'écran_20261124_143311.png)
 
 ## Installation Wazuh Dashboard
+
+Vous avez simplement à executer la commande 
+
+```
+bash wazuh-install.sh --wazuh-dashboard dashboard
+```
+
+Il vous suffira aprés d'aller sur `https://<ip>` pour avoir accées à l'interface web.
+
+![](img/Capture%20d'écran_20261125_091656.png)
+
+Les login sont affiché dans la console a la fin de l'installation
+
+![](img/Capture%20d'écran_20261125_091923.png)
